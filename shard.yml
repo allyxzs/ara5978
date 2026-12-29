@@ -1,0 +1,10 @@
+name: ara5978
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Fences, Roads & Improvements Guide — Guide to posts, wire and living fences (ARA 5978, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara5978:
+    main: src/main.cr
