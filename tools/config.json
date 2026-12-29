@@ -1,0 +1,33 @@
+{
+ "n": 5978,
+ "name": "Fences, Roads & Improvements Guide",
+ "function": "Guide to posts, wire and living fences",
+ "palette": "#90e0a8",
+ "layout": "barn",
+ "port": 59780,
+ "defaults": [
+  42.0,
+  10.5,
+  1.0,
+  6.0
+ ],
+ "result": [
+  31.5,
+  5.25,
+  16.5,
+  25.0
+ ],
+ "inputs": [
+  "Topics to learn (fence and road tasks)",
+  "Topics already covered",
+  "Topics per week",
+  "Weeks of study"
+ ],
+ "outputs": [
+  "Topics left",
+  "Needed per week",
+  "Projected covered",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M22 30 v64 M60 22 v72 M98 30 v64 M14 48 h92 M14 74 h92\" stroke=\"#90e0a8\" stroke-width=\"6\" stroke-linecap=\"round\"/></svg>"
+}
